@@ -1,11 +1,38 @@
 {
-  "background_color": "#ffffff",
-  "dir": "ltr",
+  "name": "Guardián Mayor",
+  "short_name": "Guardián",
+  "description": "App de emergencias y salud para adultos mayores con IA, detector de caídas y alertas automáticas",
+  "start_url": ".",
   "display": "standalone",
-  "name": "guardianmayor.github",
-  "orientation": "any",
-  "scope": "/",
-  "short_name": "guardianmayor.github",
-  "start_url": "/",
-  "theme_color": "#1a3a5c"
+  "orientation": "portrait",
+  "background_color": "#0f2340",
+  "theme_color": "#1a3a5c",
+  "lang": "es-MX",
+  "categories": ["health", "medical", "lifestyle"],
+  "icons": [
+    {
+      "src": "https://guardianmayor.github.io/guardian-mayor-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://guardianmayor.github.io/guardian-mayor-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "https://guardianmayor.github.io/guardian-mayor-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://guardianmayor.github.io/guardian-mayor-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
 }
